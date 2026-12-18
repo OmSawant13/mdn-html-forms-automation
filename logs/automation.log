@@ -1,0 +1,112 @@
+2026-12-11 22:51:56 [INFO ] MdnFormValidationTest - Launching Chrome (headless=false)
+2026-12-11 22:52:06 [INFO ] ExtentReportExtension - ===== START TC-12: Full MDN validation form checks required radio, age (12-120), fruit list, and email format =====
+2026-12-11 22:52:06 [INFO ] MdnFormValidationPage - Opening live MDN widget 'full-example' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation
+2026-12-11 22:52:09 [INFO ] MdnFormValidationPage - Typing 'invalid-email-format' into By.id: t2
+2026-12-11 22:52:10 [INFO ] MdnFormValidationPage - Typing '8' into By.id: n1
+2026-12-11 22:52:11 [INFO ] MdnFormValidationPage - Typing '21' into By.id: n1
+2026-12-11 22:52:12 [INFO ] MdnFormValidationPage - Typing 'Banana' into By.id: t1
+2026-12-11 22:52:13 [INFO ] MdnFormValidationPage - Typing 'student@college.edu' into By.id: t2
+2026-12-11 22:52:14 [INFO ] MdnFormValidationPage - Typing 'All constraints satisfied!' into By.id: t3
+2026-12-11 22:52:15 [INFO ] ExtentReportExtension - PASS  TC-12: Full MDN validation form checks required radio, age (12-120), fruit list, and email format
+2026-12-11 22:52:15 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-12_Pass_20261211_225215.png
+2026-12-11 22:52:15 [INFO ] ExtentReportExtension - ===== START TC-11: Constraining length (minlength=6, maxlength=6) and numeric range (min=1, max=10) =====
+2026-12-11 22:52:15 [INFO ] MdnFormValidationPage - Opening live MDN widget 'constraining-values' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation
+2026-12-11 22:52:16 [INFO ] MdnFormValidationPage - Typing 'fig' into By.id: choose
+2026-12-11 22:52:17 [INFO ] MdnFormValidationPage - Typing 'strawberry' into By.id: choose
+2026-12-11 22:52:18 [INFO ] MdnFormValidationPage - Typing '0' into By.id: number
+2026-12-11 22:52:19 [INFO ] MdnFormValidationPage - Typing '25' into By.id: number
+2026-12-11 22:52:20 [INFO ] MdnFormValidationPage - Typing '5' into By.id: number
+2026-12-11 22:52:20 [INFO ] ExtentReportExtension - PASS  TC-11: Constraining length (minlength=6, maxlength=6) and numeric range (min=1, max=10)
+2026-12-11 22:52:21 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-11_Pass_20261211_225220.png
+2026-12-11 22:52:21 [INFO ] ExtentReportExtension - ===== START TC-09: HTML5 'required' attribute flags empty field (valueMissing) until filled =====
+2026-12-11 22:52:21 [INFO ] MdnFormValidationPage - Opening live MDN widget 'the-required-attribute' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation
+2026-12-11 22:52:23 [INFO ] MdnFormValidationPage - Typing 'banana' into By.id: choose
+2026-12-11 22:52:24 [INFO ] ExtentReportExtension - PASS  TC-09: HTML5 'required' attribute flags empty field (valueMissing) until filled
+2026-12-11 22:52:24 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-09_Pass_20261211_225224.png
+2026-12-11 22:52:24 [INFO ] ExtentReportExtension - ===== START TC-13: MDN JavaScript Constraint Validation API sets custom error message on invalid email =====
+2026-12-11 22:52:24 [INFO ] MdnFormValidationPage - Opening live MDN widget 'custom-error-message' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation
+2026-12-11 22:52:26 [INFO ] MdnFormValidationPage - Typing 'notAnEmail' into By.id: mail
+2026-12-11 22:52:27 [INFO ] MdnFormValidationPage - Typing 'valid@mozilla.org' into By.id: mail
+2026-12-11 22:52:28 [INFO ] ExtentReportExtension - PASS  TC-13: MDN JavaScript Constraint Validation API sets custom error message on invalid email
+2026-12-11 22:52:28 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-13_Pass_20261211_225228.png
+2026-12-11 22:52:28 [INFO ] ExtentReportExtension - ===== START TC-10: Regex 'pattern' attribute ([Bb]anana|[Cc]herry) rejects 'apple' and accepts 'Cherry' =====
+2026-12-11 22:52:28 [INFO ] MdnFormValidationPage - Opening live MDN widget 'validate-regular-expression' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation
+2026-12-11 22:52:30 [INFO ] MdnFormValidationPage - Typing 'apple' into By.id: choose
+2026-12-11 22:52:31 [INFO ] MdnFormValidationPage - Typing 'Cherry' into By.id: choose
+2026-12-11 22:52:32 [INFO ] ExtentReportExtension - PASS  TC-10: Regex 'pattern' attribute ([Bb]anana|[Cc]herry) rejects 'apple' and accepts 'Cherry'
+2026-12-11 22:52:32 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-10_Pass_20261211_225232.png
+2026-12-11 22:52:32 [INFO ] MdnFormValidationTest - Closing Chrome
+2026-12-11 22:52:40 [INFO ] ExtentReportExtension - Extent report updated: reports/ExtentReport.html
+2026-12-11 22:52:40 [INFO ] MdnFormInputsTest - Launching Chrome (headless=false)
+2026-12-11 22:52:42 [INFO ] ExtentReportExtension - ===== START TC-06: Radio button group enforces mutual exclusion (Soup / Curry / Pizza) on MDN =====
+2026-12-11 22:52:42 [INFO ] MdnFormExamplesPage - Opening live MDN widget 'radio' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Basic_native_form_controls
+2026-12-11 22:52:44 [INFO ] ExtentReportExtension - PASS  TC-06: Radio button group enforces mutual exclusion (Soup / Curry / Pizza) on MDN
+2026-12-11 22:52:44 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-06_Pass_20261211_225244.png
+2026-12-11 22:52:44 [INFO ] ExtentReportExtension - ===== START TC-08: Complete MDN structured Payment Form (radio title, password, card dropdown, MM/YY expiry) =====
+2026-12-11 22:52:44 [INFO ] MdnFormExamplesPage - Opening live MDN widget 'building_a_form_structure' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/How_to_structure_a_web_form
+2026-12-11 22:52:45 [INFO ] MdnFormExamplesPage - Typing 'Om Sawant' into By.id: name
+2026-12-11 22:52:46 [INFO ] MdnFormExamplesPage - Typing 'om@university.edu' into By.id: mail
+2026-12-11 22:52:47 [INFO ] MdnFormExamplesPage - Typing 'ExamProject#2026' into By.id: pwd
+2026-12-11 22:52:48 [INFO ] MdnFormExamplesPage - Typing '4111222233334444' into By.id: number
+2026-12-11 22:52:49 [INFO ] MdnFormExamplesPage - Typing '08/29' into By.id: expiration
+2026-12-11 22:52:50 [INFO ] ExtentReportExtension - PASS  TC-08: Complete MDN structured Payment Form (radio title, password, card dropdown, MM/YY expiry)
+2026-12-11 22:52:51 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-08_Pass_20261211_225250.png
+2026-12-11 22:52:51 [INFO ] ExtentReportExtension - ===== START TC-05: Checkboxes support default checked state and independent toggling on MDN =====
+2026-12-11 22:52:51 [INFO ] MdnFormExamplesPage - Opening live MDN widget 'checkbox' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Basic_native_form_controls
+2026-12-11 22:52:52 [INFO ] ExtentReportExtension - PASS  TC-05: Checkboxes support default checked state and independent toggling on MDN
+2026-12-11 22:52:52 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-05_Pass_20261211_225252.png
+2026-12-11 22:52:52 [INFO ] ExtentReportExtension - ===== START TC-04: Fill Name, Email, Message textarea and submit on MDN 'Your first form' =====
+2026-12-11 22:52:52 [INFO ] MdnFormExamplesPage - Opening live MDN widget 'summary' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Your_first_form
+2026-12-11 22:52:54 [INFO ] MdnFormExamplesPage - Typing 'Om Sawant' into By.id: name
+2026-12-11 22:52:55 [INFO ] MdnFormExamplesPage - Typing 'om.sawant@example.com' into By.id: mail
+2026-12-11 22:52:56 [INFO ] MdnFormExamplesPage - Typing 'Automated test message on MDN live HTML form.' into By.id: msg
+2026-12-11 22:52:57 [INFO ] ExtentReportExtension - PASS  TC-04: Fill Name, Email, Message textarea and submit on MDN 'Your first form'
+2026-12-11 22:52:57 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-04_Pass_20261211_225257.png
+2026-12-11 22:52:57 [INFO ] ExtentReportExtension - ===== START TC-07: <select> dropdown and <optgroup> categorized dropdown selection on MDN =====
+2026-12-11 22:52:57 [INFO ] MdnFormExamplesPage - Opening live MDN widget 'basic_example' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Other_form_controls
+2026-12-11 22:52:59 [INFO ] MdnFormExamplesPage - Opening live MDN widget 'using_optgroup' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Other_form_controls
+2026-12-11 22:53:00 [INFO ] ExtentReportExtension - PASS  TC-07: <select> dropdown and <optgroup> categorized dropdown selection on MDN
+2026-12-11 22:53:00 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-07_Pass_20261211_225300.png
+2026-12-11 22:53:00 [INFO ] MdnFormInputsTest - Closing Chrome
+2026-12-11 22:53:16 [INFO ] ExtentReportExtension - Extent report updated: reports/ExtentReport.html
+2026-12-11 22:53:16 [INFO ] MdnLabelsAndAccessibilityTest - Launching Chrome (headless=false)
+2026-12-11 22:53:17 [INFO ] ExtentReportExtension - ===== START TC-18: Keyboard accessibility — Tab key moves focus sequentially (Name -> Email -> Message -> Button) =====
+2026-12-11 22:53:17 [INFO ] MdnFormExamplesPage - Opening live MDN widget 'summary' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Your_first_form
+2026-12-11 22:53:34 [INFO ] ExtentReportExtension - PASS  TC-18: Keyboard accessibility — Tab key moves focus sequentially (Name -> Email -> Message -> Button)
+2026-12-11 22:53:34 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-18_Pass_20261211_225334.png
+2026-12-11 22:53:34 [INFO ] ExtentReportExtension - ===== START TC-17: MDN Web Forms page declares valid document language, <main> landmark, and iframe titles =====
+2026-12-11 22:53:34 [INFO ] MdnFormsHubPage - Opening case-study URL https://developer.mozilla.org/en-US/docs/Learn/Forms
+2026-12-11 22:53:57 [INFO ] ExtentReportExtension - PASS  TC-17: MDN Web Forms page declares valid document language, <main> landmark, and iframe titles
+2026-12-11 22:53:58 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-17_Pass_20261211_225357.png
+2026-12-11 22:53:58 [INFO ] ExtentReportExtension - ===== START TC-14: Every input/textarea in MDN 'Your first form' has a matching non-empty <label for='id'> =====
+2026-12-11 22:53:58 [INFO ] MdnFormExamplesPage - Opening live MDN widget 'summary' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Your_first_form
+2026-12-11 22:53:59 [INFO ] ExtentReportExtension - PASS  TC-14: Every input/textarea in MDN 'Your first form' has a matching non-empty <label for='id'>
+2026-12-11 22:53:59 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-14_Pass_20261211_225359.png
+2026-12-11 22:53:59 [INFO ] ExtentReportExtension - ===== START TC-16: Semantic <fieldset> groups in MDN forms always contain a descriptive <legend> =====
+2026-12-11 22:53:59 [INFO ] MdnFormExamplesPage - Opening live MDN widget 'fieldset-legend' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/How_to_structure_a_web_form
+2026-12-11 22:54:00 [INFO ] MdnFormExamplesPage - Opening live MDN widget 'building_a_form_structure' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/How_to_structure_a_web_form
+2026-12-11 22:54:01 [INFO ] ExtentReportExtension - PASS  TC-16: Semantic <fieldset> groups in MDN forms always contain a descriptive <legend>
+2026-12-11 22:54:01 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-16_Pass_20261211_225401.png
+2026-12-11 22:54:01 [INFO ] ExtentReportExtension - ===== START TC-15: Clicking <label> elements focuses text inputs and selects radio buttons (hit-area a11y) =====
+2026-12-11 22:54:01 [INFO ] MdnFormExamplesPage - Opening live MDN widget 'summary' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Your_first_form
+2026-12-11 22:54:02 [INFO ] MdnFormExamplesPage - Opening live MDN widget 'fieldset-legend' from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/How_to_structure_a_web_form
+2026-12-11 22:54:03 [INFO ] ExtentReportExtension - PASS  TC-15: Clicking <label> elements focuses text inputs and selects radio buttons (hit-area a11y)
+2026-12-11 22:54:03 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-15_Pass_20261211_225403.png
+2026-12-11 22:54:03 [INFO ] MdnLabelsAndAccessibilityTest - Closing Chrome
+2026-12-11 22:54:03 [INFO ] ExtentReportExtension - Extent report updated: reports/ExtentReport.html
+2026-12-11 22:54:03 [INFO ] MdnHubNavigationTest - Launching Chrome (headless=false)
+2026-12-11 22:54:05 [INFO ] ExtentReportExtension - ===== START TC-01: Case-study URL loads MDN 'Web forms' guide with valid title & heading =====
+2026-12-11 22:54:05 [INFO ] MdnFormsHubPage - Opening case-study URL https://developer.mozilla.org/en-US/docs/Learn/Forms
+2026-12-11 22:54:06 [INFO ] ExtentReportExtension - PASS  TC-01: Case-study URL loads MDN 'Web forms' guide with valid title & heading
+2026-12-11 22:54:06 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-01_Pass_20261211_225406.png
+2026-12-11 22:54:06 [INFO ] ExtentReportExtension - ===== START TC-02: Hub page lists core HTML Form tutorials (Your first form, Form validation, etc.) =====
+2026-12-11 22:54:06 [INFO ] MdnFormsHubPage - Opening case-study URL https://developer.mozilla.org/en-US/docs/Learn/Forms
+2026-12-11 22:54:07 [INFO ] ExtentReportExtension - PASS  TC-02: Hub page lists core HTML Form tutorials (Your first form, Form validation, etc.)
+2026-12-11 22:54:07 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-02_Pass_20261211_225407.png
+2026-12-11 22:54:07 [INFO ] ExtentReportExtension - ===== START TC-03: Navigating from Hub -> 'Your first form' renders the live interactive HTML form =====
+2026-12-11 22:54:07 [INFO ] MdnFormsHubPage - Opening case-study URL https://developer.mozilla.org/en-US/docs/Learn/Forms
+2026-12-11 22:54:08 [INFO ] MdnFormsHubPage - Clicking tutorial link 'Your_first_form'
+2026-12-11 22:54:09 [INFO ] ExtentReportExtension - PASS  TC-03: Navigating from Hub -> 'Your first form' renders the live interactive HTML form
+2026-12-11 22:54:09 [INFO ] ScreenshotUtil - Screenshot saved: reports/screenshots/TC-03_Pass_20261211_225409.png
+2026-12-11 22:54:09 [INFO ] MdnHubNavigationTest - Closing Chrome
+2026-12-11 22:54:09 [INFO ] ExtentReportExtension - Extent report updated: reports/ExtentReport.html

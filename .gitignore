@@ -1,0 +1,19 @@
+# Maven build output
+target/
+
+# Node / Cypress dependencies
+**/node_modules/
+
+# Root JMeter runtime scratch log
+/jmeter.log
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/

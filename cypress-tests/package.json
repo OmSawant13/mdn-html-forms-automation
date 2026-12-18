@@ -1,0 +1,13 @@
+{
+  "name": "mdn-forms-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Topic 60 - MDN HTML Forms: Cypress scenario",
+  "scripts": {
+    "cy:run": "cypress run --browser chrome",
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
